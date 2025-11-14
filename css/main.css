@@ -1,0 +1,429 @@
+* {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position:fixed;
+    background-color: white;
+    width: 100%;
+    top: 0;
+}
+nav img {
+    padding-right: 2rem;
+}
+nav a {
+    margin-right: 1rem;
+    padding:0.3rem;
+    color:black;
+    font-size: 1.5rem;
+    text-decoration:none;
+    border: 3px solid whitesmoke;
+    background-color:rgba(108, 226, 214, 0.789);
+}
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top:3rem;
+}
+h1 {
+    font-size:3rem;
+}
+aside {
+    background: url(../img/gradual\ -\ copia.png) center/cover;
+    padding-left:2rem;
+    padding-right:2rem;
+    margin-bottom:2rem;
+}
+.titulo2 {
+    background-color:white;
+    padding:30px;
+    border: 3px solid turquoise;
+    max-width:500px;
+}
+main p {
+    padding-left:2rem;
+    padding-right:2rem;
+    font-size:1.1rem;
+}
+.empresa {
+    padding-bottom:5rem;
+}
+.logos {
+    padding-right:20px;
+}
+.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+h3 {
+    padding-top:1rem;
+    padding-bottom:1rem;
+    background-color: turquoise;
+    margin-left:160px;
+    margin-right:160px;
+    font-size: 1.5rem;
+}
+main img {
+    padding-top:2rem;
+}
+.info img {
+    background-color:white;
+    padding:30px;
+    border: 2px solid turquoise;
+}
+footer {
+    margin-top:2rem;
+    padding:1rem;
+    background-color: whitesmoke;
+    color:gray;
+}
+hr {     
+  height: 2px;             
+  background-color: gray;
+  margin: 20px 0;          
+  width: 80%;          
+}
+
+.main-pricing {
+    text-align: center;
+    padding-top: 6rem;
+}
+
+.h1-pricing {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.planes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.plan {
+    background-color: white;
+    border: 2px solid turquoise;
+    border-radius: 10px;
+    padding: 2rem;
+    width: 250px;
+    box-shadow: 0 4px 10px turquoise;
+}
+
+.plan h2 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.plan p {
+    font-size: 1rem;
+    color: #555;
+    min-height: 80px;
+}
+
+.precio {
+    font-size: 2rem;
+    margin: 1rem 0;
+}
+
+.precio span {
+    font-size: 0.9rem;
+    color: #888;
+}
+
+button {
+    background-color: turquoise;
+    color: white;
+    border: none;
+    padding: 0.8rem 1rem;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+
+@media only screen and (max-width: 800px) {
+    .planes {
+        flex-direction: column;
+        align-items: center;
+    }
+    .texto {
+        max-width: 700px;
+        padding-right: 150px;
+        padding-left: 150px;
+    }
+}
+
+@media only screen and (min-width: 800px) {
+   nav a {
+        margin:1.5rem;
+        color:black;
+    }
+    h1 {
+        padding-top:2rem;
+        font-size:5rem;
+    }
+    aside p {
+        font-size:2rem;
+    }
+    aside img {
+        height: 600px;
+        width: 600px;
+    }
+    .titulo2 {
+        background-color:white;
+        border: 3px solid turquoise;
+        max-width:600px;
+        font-size:2rem;
+    }
+    main p {
+        padding-left:3rem;
+        padding-right:3rem;
+        font-size:1.4rem;
+        max-width:950px;
+    }
+    h2 {
+        font-size: 2rem;
+    }
+    h3 {
+        margin-left:250px;
+        margin-right:250px;
+        font-size: 2rem;
+    }
+}
+    * {
+        background-color: whitesmoke;
+        font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+
+    /*Menu de Nav*/
+
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position:fixed;
+        background-color: white;
+        width: 100%;
+        top: 0;
+    }
+    nav img {
+        padding-right: 2rem;
+    }
+    nav a {
+        margin-right: 1rem;
+        padding:0.3rem;
+        color:black;
+        font-size: 1.5rem;
+        text-decoration:none;
+        border: 3px solid whitesmoke;
+        background-color:rgba(108, 226, 214, 0.789);
+    }
+
+    main#Caracteristiques{
+        padding-top: 20px;
+        text-align: center;
+    }
+
+    /*FEATURES*/
+
+#Cartas {
+    max-width: 1300px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+
+#Cartas h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin: 60px 0 30px 0;
+    color: #0a2c33;
+    position: relative;
+}
+
+
+#Cartas h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #00bfa6;
+    margin: 10px auto 0 auto;
+    border-radius: 2px;
+}
+
+
+#Cartas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+
+.card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    border: 1px solid turquoise;
+}
+
+.card img {
+    width: 55px;
+    height: 55px;
+    margin-bottom: 15px;
+    background-color: white;
+}
+
+.card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    color: #1a1a1a;
+    background-color: white;
+}
+
+.card p {
+    font-size: 1rem;
+    color: black;
+    background-color: white;
+    line-height: 1.6;
+}
+
+
+#Cartas h2 {
+    grid-column: 1 / -1;
+}
+
+
+
+@media (max-width: 500px) {
+    #Cartas {
+        grid-template-columns: 1fr;
+    }
+
+    #Cartas h2 {
+        font-size: 1.6rem;
+    }
+}
+
+
+
+
+
+/* SUPPORT */
+
+
+.SUPPORT {
+  display: grid;
+  margin-top: 100px;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "contacte informacio"
+    "formulari informacio"
+    ". mapa";
+  gap: 20px;
+  padding: 20px;
+  background-color: whitesmoke;
+  color: #333;
+}
+
+
+#contacte-principal {
+  grid-area: contacte;
+  border: 2px solid turquoise;
+  border-radius: 8px;
+  background-color: white;
+  padding: 20px;
+}
+
+#formulari-contacte {
+  grid-area: formulari;
+  border: 2px solid turquoise;
+  border-radius: 8px;
+  background-color: white;
+  padding: 20px;
+}
+
+#informacio-contacte {
+  grid-area: informacio;
+  background-color: #e0f7f7;
+  border: 2px solid turquoise;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+#mapa {
+  grid-area: mapa;
+  border: 2px solid turquoise;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+#mapa iframe {
+  width: 100%;
+  height: 300px;
+  border: none;
+}
+
+
+#formulari-contacte input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid turquoise;
+  border-radius: 5px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+#formulari-contacte button {
+  background-color: turquoise;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#formulari-contacte button:hover {
+  background-color: #009999;
+}
+
+
+@media (max-width: 500px) {
+  .SUPPORT {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "contacte"
+      "formulari"
+      "informacio"
+      "mapa";
+  }
+
+  #mapa iframe {
+    height: 220px;
+  }
+}

@@ -1,0 +1,118 @@
+* {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+* {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position:fixed;
+    background-color: white;
+    width: 100%;
+    top: 0;
+}
+nav img {
+    padding-right: 2rem;
+}
+nav a {
+    margin-right: 1rem;
+    padding:0.3rem;
+    color:black;
+    font-size: 1.5rem;
+    text-decoration:none;
+    border: 3px solid whitesmoke;
+    background-color:rgba(108, 226, 214, 0.789);
+}
+
+main {
+    text-align: center;
+    padding-top: 6rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+
+.planes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.plan {
+    background-color: white;
+    border: 2px solid turquoise;
+    border-radius: 10px;
+    padding: 2rem;
+    width: 250px;
+    box-shadow: 0 4px 10px turquoise;
+}
+
+.plan h2 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.plan p {
+    font-size: 1rem;
+    color: #555;
+    min-height: 80px;
+}
+
+.precio {
+    font-size: 2rem;
+    margin: 1rem 0;
+}
+
+.precio span {
+    font-size: 0.9rem;
+    color: #888;
+}
+
+button {
+    background-color: turquoise;
+    color: white;
+    border: none;
+    padding: 0.8rem 1rem;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+footer {
+    text-align: center;
+    margin-top: 3rem;
+    padding: 1rem;
+    background-color: whitesmoke;
+    color: gray;
+}
+
+@media only screen and (max-width: 800px) {
+    .planes {
+        flex-direction: column;
+        align-items: center;
+    }
+    .texto {
+        max-width: 700px;
+        padding-right: 150px;
+        padding-left: 150px;
+    }
+}
